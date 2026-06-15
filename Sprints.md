@@ -1,0 +1,266 @@
+# Sprints
+
+Each week follows the same structure:
+- **Plan** — written at the start of the week
+- **Review** — written at the end, what actually shipped
+- **Retrospective** — honest reflection, what to change
+
+Issues are tagged with `week-N` labels and tracked on the GitHub Projects board.
+
+---
+
+## Week 1 — Architecture + project setup
+**Goal:** Repo fully scaffolded, conventions in place, wiki complete, Next.js project initialised, Prisma schema written. No user-facing features yet — this week is foundation only.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #1 | [Chore] Initial repo scaffold and conventions setup | — |
+| #2 | [Chore] Initialise Next.js 15 project with TypeScript and Tailwind | — |
+| #3 | [Chore] Configure Prisma with Supabase PostgreSQL | — |
+| #4 | [Chore] Write Prisma schema for all tables | — |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 2 — Auth + user creation
+**Goal:** A real user can sign in with GitHub or Google, have a profile created in the database, and land on a protected dashboard route.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #5 | [Feature] User can sign in via GitHub OAuth | REQ-001 |
+| #6 | [Feature] User can sign in via Google OAuth | REQ-001 |
+| #7 | [Feature] User profile created on first login | REQ-002 |
+| #8 | [Feature] Unauthenticated users redirected to login | REQ-001 |
+| #9 | [Feature] Basic dashboard shell (protected route) | REQ-010 |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 3 — Rooms (create + join)
+**Goal:** A user can create a study room and another user can join it. No real-time yet — just the data layer and basic UI working end to end.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #10 | [Feature] API route: create study room | REQ-003 |
+| #11 | [Feature] UI: create room form and submission | REQ-003 |
+| #12 | [Feature] Redirect to room page on successful creation | REQ-003 |
+| #13 | [Feature] API route: join a public room | REQ-004 |
+| #14 | [Feature] UI: public room listing page | REQ-004 |
+| #15 | [Feature] UI: room page shell with participant list | REQ-004 |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 4 — Real-time presence + text chat (WebSockets)
+**Goal:** Users in a room see each other's presence update live. Users can send and receive text messages in the room in real time. Both features run over the same Pusher setup.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #16 | [Chore] Set up Pusher account and configure env vars | — |
+| #17 | [Feature] Server triggers Pusher event on room join | REQ-005 |
+| #18 | [Feature] Server triggers Pusher event on room leave | REQ-005 |
+| #19 | [Feature] Client subscribes to room Pusher channel | REQ-005 |
+| #20 | [Feature] Participant list updates in real time on join/leave | REQ-005 |
+| #21 | [Feature] API route: send a message in a room | REQ-013 |
+| #22 | [Feature] UI: chat panel in room with message input | REQ-013 |
+| #23 | [Feature] Messages appear in real time via Pusher for all room members | REQ-013 |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 5 — Pomodoro timer + session recording
+**Goal:** A user can run a Pomodoro timer in a room. When they leave, a session record is written to the database.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #24 | [Feature] Pomodoro timer UI (25 min work / 5 min break) | REQ-006 |
+| #25 | [Feature] Timer state synced via Pusher to all room members | REQ-006 |
+| #26 | [Feature] API route: record completed Pomodoro | REQ-006 |
+| #27 | [Feature] API route: end session on room leave | REQ-007 |
+| #28 | [Feature] Session record written with duration on leave | REQ-007 |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 6 — XP + streaks
+**Goal:** XP is calculated and awarded at session end. Streaks increment on consecutive daily sessions. Dashboard reflects both.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #29 | [Feature] XP calculation logic on session end | REQ-008 |
+| #30 | [Feature] USER.xp incremented after each session | REQ-008 |
+| #31 | [Feature] Streak calculation on session end | REQ-009 |
+| #32 | [Feature] Streak resets if no session previous day | REQ-009 |
+| #33 | [Feature] Dashboard shows XP and streak | REQ-010 |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 7 — Dashboard + session history + leaderboard
+**Goal:** Dashboard fully functional. Session history page live. Leaderboard showing all users ranked by XP.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #34 | [Feature] Dashboard: total hours studied | REQ-010 |
+| #35 | [Feature] Dashboard: recent sessions list | REQ-010 |
+| #36 | [Feature] Session history page | REQ-012 |
+| #37 | [Feature] Leaderboard page — all users ranked by XP | REQ-011 |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 8 — Polish + bug fixes
+**Goal:** Everything works end to end. UI is clean and consistent. No major bugs remaining.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #38 | [Chore] Responsive design audit — mobile layout | — |
+| #39 | [Chore] Error handling on all API routes | — |
+| #40 | [Chore] Loading states on all async operations | — |
+| #41 | [Bug] To be created as bugs are found in weeks 1–7 | — |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 9 — Beta launch
+**Goal:** App deployed to production. Public beta opens. Real users can sign in and use Lokk.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #42 | [Chore] Configure production env vars on Vercel | — |
+| #43 | [Chore] Verify OAuth redirect URIs for production domain | — |
+| #44 | [Chore] Final README and docs pass | — |
+| #45 | [Chore] Open public beta — share link in content post | — |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**What to change next week:**
+
+---
+
+## Week 10 — Buffer + retrospective
+**Goal:** Fix beta feedback. Write portfolio case study and public retrospective.
+
+### Plan
+
+| Issue | Title | Requirement |
+|-------|-------|-------------|
+| #46 | [Bug] Beta feedback — round 1 fixes | — |
+| #47 | [Docs] Write portfolio case study | — |
+| #48 | [Docs] Public retrospective: what I built, what I learned | — |
+
+### Review
+> Fill in at end of week
+
+### Retrospective
+
+**What went well:**
+
+**What didn't:**
+
+**Final reflections:**
