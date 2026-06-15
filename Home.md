@@ -27,4 +27,4 @@ Requirement (this wiki) → Issue (GitHub) → Branch → Commits → PR → Clo
 
 - Repo: https://github.com/iftyzubaer/lokk
 - Deployed app: https://lokk.vercel.app
-- GitHub Projects board: [gonna add the link when created]
+- GitHub Projects board: [Lokk board](https://github.com/users/iftyzubaer/projects/2)
