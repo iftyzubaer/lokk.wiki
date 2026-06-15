@@ -33,23 +33,24 @@ Requirements follow MoSCoW prioritisation:
 |----|-------------|--------|
 | REQ-011 | A user can see a leaderboard of all users ranked by XP | |
 | REQ-012 | A user can view their full session history with dates and durations | |
+| REQ-013 | A user can send and receive text messages inside a study room in real time | |
 
 ## Could have
 
 | ID | Requirement | Issues |
 |----|-------------|--------|
-| REQ-013 | A user can send a room invite link to a friend | |
-| REQ-014 | A room has an optional focus goal set by the host | |
+| REQ-014 | A user can send a room invite link to a friend | |
+| REQ-015 | A room has an optional focus goal set by the host | |
 
 ## Won't have (v1)
 
 | ID | Requirement | Notes |
 |----|-------------|-------|
-| REQ-015 | Mobile app (iOS / Android) | Post-v1 |
-| REQ-016 | AI study suggestions | Post-v1 |
-| REQ-017 | Calendar and session scheduling | Post-v1 |
-| REQ-018 | Email / password authentication | OAuth only for v1 |
-| REQ-019 | In-room text or voice chat | Post-v1 |
+| REQ-016 | Mobile app (iOS / Android) | Post-v1 |
+| REQ-017 | AI study suggestions | Post-v1 |
+| REQ-018 | Calendar and session scheduling | Post-v1 |
+| REQ-019 | Email / password authentication | OAuth only for v1 |
+| REQ-020 | In-room voice chat | Post-v1 |
 
 ---
 
@@ -58,3 +59,5 @@ Requirements follow MoSCoW prioritisation:
 | Date | Change | Reason |
 |------|--------|--------|
 | 2025-06 | Initial requirements defined | Project kickoff |
+| 2025-06 | Added REQ-013 (text chat) to Should have | Feasible using existing Pusher setup |
+| 2025-06 | Split original REQ-019 into REQ-013 (text) and REQ-020 (voice) | Voice chat requires WebRTC — out of scope for v1 |
