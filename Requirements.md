@@ -1,0 +1,60 @@
+# Requirements
+
+## How to read this page
+
+Each requirement has a unique ID (REQ-NNN). Every GitHub issue must reference the requirement ID it implements. The Issues column is updated as issues are created. This page is a living document — changes are logged at the bottom with a reason and date.
+
+Requirements follow MoSCoW prioritisation:
+- **Must have** — MVP is not shippable without these
+- **Should have** — strong value, included if time allows
+- **Could have** — nice to have, deferred if under time pressure
+- **Won't have (v1)** — explicitly out of scope for this release
+
+---
+
+## Must have
+
+| ID | Requirement | Issues |
+|----|-------------|--------|
+| REQ-001 | A user can sign up and log in using GitHub or Google OAuth | |
+| REQ-002 | On first login, a user profile is created with name, email, and avatar | |
+| REQ-003 | An authenticated user can create a named study room with an optional subject | |
+| REQ-004 | An authenticated user can join an existing public study room | |
+| REQ-005 | Users in a room can see who else is currently present, updated in real time | |
+| REQ-006 | A user in a room can start a Pomodoro timer (25 min work / 5 min break) | |
+| REQ-007 | When a user leaves a room, a session record is created with duration | |
+| REQ-008 | A user earns XP at the end of each session (10 XP per Pomodoro + 1 XP per minute) | |
+| REQ-009 | A user has a streak counter that increments on consecutive daily sessions | |
+| REQ-010 | A user can view their dashboard showing XP, streak, total hours, and recent sessions | |
+
+## Should have
+
+| ID | Requirement | Issues |
+|----|-------------|--------|
+| REQ-011 | A user can see a leaderboard of all users ranked by XP | |
+| REQ-012 | A user can view their full session history with dates and durations | |
+
+## Could have
+
+| ID | Requirement | Issues |
+|----|-------------|--------|
+| REQ-013 | A user can send a room invite link to a friend | |
+| REQ-014 | A room has an optional focus goal set by the host | |
+
+## Won't have (v1)
+
+| ID | Requirement | Notes |
+|----|-------------|-------|
+| REQ-015 | Mobile app (iOS / Android) | Post-v1 |
+| REQ-016 | AI study suggestions | Post-v1 |
+| REQ-017 | Calendar and session scheduling | Post-v1 |
+| REQ-018 | Email / password authentication | OAuth only for v1 |
+| REQ-019 | In-room text or voice chat | Post-v1 |
+
+---
+
+## Change log
+
+| Date | Change | Reason |
+|------|--------|--------|
+| 2025-06 | Initial requirements defined | Project kickoff |
