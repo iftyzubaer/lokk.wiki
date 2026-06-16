@@ -1,53 +1,6 @@
 ## System diagram
-```
-┌──────────────────────────────────────────────────────────────┐
+<img width="full" height="full" alt="lokk_system_architecture_v2" src="https://github.com/user-attachments/assets/c4809f91-b570-4664-a059-a58e681b25b8" />
 
-│                      Browser (client)                        │
-
-│       React · Tailwind · shadcn/ui · Pusher client SDK       │
-
-└──────────────┬────────────────────────────┬──────────────────┘
-
-               │ HTTP requests / responses  │ OAuth redirect
-
-               ▼                            ▼
-
-┌──────────────────────────────────────────────────────────────┐
-
-│  Vercel                                                       │
-
-│  ┌───────────────────────────┐   ┌────────────────────────┐   │
-
-│  │      Next.js server       │   │     NextAuth.js        │   │
-
-│  │  API routes · XP logic    │   │  GitHub · Google OAuth  │  │
-
-│  │  session management       │   │  JWT session tokens     │  │
-
-│  └──────────┬────────────────┘   └─────────────────────────┘  │
-
-└─────────────┼─────────────────────────────────────────────────┘
-
-              │ read / write     │ trigger event
-
-              ▼                  ▼
-
-┌─────────────────────┐   ┌──────────────────────────────────┐
-
-│     Supabase        │   │            Pusher                │
-
-│     PostgreSQL      │   │      WebSocket channels          │
-
-│     Prisma ORM      │   │  presence · chat · live events   │
-
-└─────────────────────┘   └──────────────────┬───────────────┘
-
-                                             │ pushes events to browser
-
-                                             ▼
-
-                                    (back to browser above)
-```
 ---
 
 ## Key data flows
