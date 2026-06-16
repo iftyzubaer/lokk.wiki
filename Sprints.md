@@ -1,5 +1,3 @@
-# Sprints
-
 Each week follows the same structure:
 - **Plan** — written at the start of the week
 - **Review** — written at the end, what actually shipped
