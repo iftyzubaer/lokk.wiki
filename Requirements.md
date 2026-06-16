@@ -1,5 +1,3 @@
-# Requirements
-
 ## How to read this page
 
 Each requirement has a unique ID (REQ-NNN). Every GitHub issue must reference the requirement ID it implements. The Issues column is updated as issues are created. This page is a living document — changes are logged at the bottom with a reason and date.
