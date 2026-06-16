@@ -1,5 +1,3 @@
-# Conventions
-
 This page defines all engineering conventions for Lokk. Follow these consistently — the goal is full traceability from requirement to deployed code.
 
 ---
