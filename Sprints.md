@@ -20,15 +20,24 @@ Issues are tagged with `week-N` labels and tracked on the GitHub Projects board.
 | #4 | [Chore] Write Prisma schema for all tables | — |
 
 ### Review
-> Fill in at end of week
+
+- #1 Done - repo scaffolded, conventions set up, wiki created, labels and board configured, `dev` branch created
+- #2 Done - Next.js 15 initialised with TypeScript, Tailwind, shadcn/ui (Vega preset)
+- #3 Done - Prisma configured with Supabase PostgreSQL (had to work around Prisma 7's new config-based datasource setup)
+- #4 Done - full schema defined and pushed to Supabase, all 6 tables verified in Prisma Studio
+
+All four week 1 issues shipped. `dev` merged into `main`, tagged `v0.1.0`.
 
 ### Retrospective
 
 **What went well:**
+Repo structure and conventions came together cleanly — having the wiki, templates, and labels planned out before touching code made the actual setup fast. Next.js + shadcn install was smooth. Schema design from the original ERD translated directly into Prisma models with no rework needed.
 
 **What didn't:**
+Prisma 7 changed how datasource connection URLs are configured — `url`/`directUrl` in `schema.prisma` are now deprecated in favour of `prisma.config.ts`. This wasn't expected and cost real time debugging authentication and config errors that weren't actually about credentials. Also hit a hanging connection issue on Supabase's pooled connection (port 6543) during `prisma db push` — switched to the direct connection (port 5432) for migrations, which resolved it immediately.
 
 **What to change next week:**
+When picking up a new library/tool mid-project, check its current major version docs first rather than assuming older patterns still apply — would have saved time on the Prisma config issue. Otherwise, the planning-first approach worked well and should continue for week 2.
 
 ---
 
