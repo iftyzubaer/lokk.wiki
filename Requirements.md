@@ -14,8 +14,8 @@ Requirements follow MoSCoW prioritisation:
 
 | ID | Requirement | Issues |
 |----|-------------|--------|
-| REQ-001 | A user can sign up and log in using GitHub or Google OAuth | |
-| REQ-002 | On first login, a user profile is created with name, email, and avatar | |
+| REQ-001 | A user can sign up and log in using GitHub or Google OAuth | #8, #9, #11 |
+| REQ-002 | On first login, a user profile is created with name, email, and avatar | #10 |
 | REQ-003 | An authenticated user can create a named study room with an optional subject | |
 | REQ-004 | An authenticated user can join an existing public study room | |
 | REQ-005 | Users in a room can see who else is currently present, updated in real time | |
@@ -23,7 +23,7 @@ Requirements follow MoSCoW prioritisation:
 | REQ-007 | When a user leaves a room, a session record is created with duration | |
 | REQ-008 | A user earns XP at the end of each session (10 XP per Pomodoro + 1 XP per minute) | |
 | REQ-009 | A user has a streak counter that increments on consecutive daily sessions | |
-| REQ-010 | A user can view their dashboard showing XP, streak, total hours, and recent sessions | |
+| REQ-010 | A user can view their dashboard showing XP, streak, total hours, and recent sessions | #12 |
 
 ## Should have
 
