@@ -48,11 +48,11 @@ When picking up a new library/tool mid-project, check its current major version 
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #5 | [Feature] User can sign in via GitHub OAuth | REQ-001 |
-| #6 | [Feature] User can sign in via Google OAuth | REQ-001 |
-| #7 | [Feature] User profile created on first login | REQ-002 |
-| #8 | [Feature] Unauthenticated users redirected to login | REQ-001 |
-| #9 | [Feature] Basic dashboard shell (protected route) | REQ-010 |
+| #8 | [Feature] User can sign in via GitHub OAuth | REQ-001 |
+| #9 | [Feature] User can sign in via Google OAuth | REQ-001 |
+| #10 | [Feature] User profile created on first login | REQ-002 |
+| #11 | [Feature] Unauthenticated users redirected to login | REQ-001 |
+| #12 | [Feature] Basic dashboard shell (protected route) | REQ-010 |
 
 ### Review
 > Fill in at end of week
