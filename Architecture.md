@@ -33,77 +33,68 @@
 
 ## Database schema
 
-### USER
-| Column | Type | Notes |
-|--------|------|-------|
-| id | UUID | Primary key |
-| name | String | From OAuth provider |
-| email | String | Unique |
-| avatar_url | String? | From OAuth provider |
-| xp | Int | Default 0 |
-| streak_count | Int | Default 0 |
-| last_active | Date? | Date of last completed session |
-| created_at | DateTime | Auto |
+```mermaid
+erDiagram
+  USER {
+    uuid id PK
+    string name
+    string email
+    string avatar_url
+    int xp
+    int streak_count
+    date last_active
+    timestamp created_at
+  }
+  ROOM {
+    uuid id PK
+    uuid host_id FK
+    string name
+    string subject
+    boolean is_public
+    string status
+    timestamp created_at
+  }
+  ROOM_PARTICIPANT {
+    uuid id PK
+    uuid room_id FK
+    uuid user_id FK
+    timestamp joined_at
+    timestamp left_at
+  }
+  SESSION {
+    uuid id PK
+    uuid user_id FK
+    uuid room_id FK
+    int duration_minutes
+    int xp_earned
+    timestamp started_at
+    timestamp ended_at
+  }
+  POMODORO {
+    uuid id PK
+    uuid session_id FK
+    int work_minutes
+    int break_minutes
+    string status
+    timestamp started_at
+  }
+  MESSAGE {
+    uuid id PK
+    uuid room_id FK
+    uuid user_id FK
+    string content
+    timestamp created_at
+  }
 
-### ROOM
-| Column | Type | Notes |
-|--------|------|-------|
-| id | UUID | Primary key |
-| host_id | UUID | FK → USER.id |
-| name | String | Room display name |
-| subject | String? | Optional subject label |
-| is_public | Boolean | Default true |
-| status | String | waiting / active / ended |
-| created_at | DateTime | Auto |
-
-### ROOM_PARTICIPANT
-| Column | Type | Notes |
-|--------|------|-------|
-| id | UUID | Primary key |
-| room_id | UUID | FK → ROOM.id |
-| user_id | UUID | FK → USER.id |
-| joined_at | DateTime | Auto |
-| left_at | DateTime? | Null while user is still in room |
-
-### SESSION
-| Column | Type | Notes |
-|--------|------|-------|
-| id | UUID | Primary key |
-| user_id | UUID | FK → USER.id |
-| room_id | UUID | FK → ROOM.id |
-| duration_minutes | Int | Calculated on session end |
-| xp_earned | Int | Calculated on session end |
-| started_at | DateTime | When user joined the room |
-| ended_at | DateTime | When user left the room |
-
-### POMODORO
-| Column | Type | Notes |
-|--------|------|-------|
-| id | UUID | Primary key |
-| session_id | UUID | FK → SESSION.id |
-| work_minutes | Int | Default 25 |
-| break_minutes | Int | Default 5 |
-| status | String | running / completed / cancelled |
-| started_at | DateTime | Auto |
-
-### MESSAGE
-| Column | Type | Notes |
-|--------|------|-------|
-| id | UUID | Primary key |
-| room_id | UUID | FK → ROOM.id |
-| user_id | UUID | FK → USER.id |
-| content | String | Message text |
-| created_at | DateTime | Auto |
-
-### Relationships
-- USER hosts many ROOMs
-- USER joins many ROOMs through ROOM_PARTICIPANT
-- USER has many SESSIONs
-- USER sends many MESSAGEs
-- ROOM has many ROOM_PARTICIPANTs
-- ROOM has many SESSIONs
-- ROOM has many MESSAGEs
-- SESSION has many POmodoros
+  USER ||--o{ ROOM : "hosts"
+  USER ||--o{ ROOM_PARTICIPANT : "joins"
+  USER ||--o{ SESSION : "logs"
+  USER ||--o{ MESSAGE : "sends"
+  ROOM ||--o{ ROOM_PARTICIPANT : "has"
+  ROOM ||--o{ SESSION : "contains"
+  ROOM ||--o{ MESSAGE : "contains"
+  SESSION ||--o{ POMODORO : "tracks"
+```
 
 ### XP calculation
 - 10 XP per completed Pomodoro
