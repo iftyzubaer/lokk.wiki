@@ -14,17 +14,17 @@ Issues are tagged with `week-N` labels and tracked on the GitHub Projects board.
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #1 | [Chore] Initial repo scaffold and conventions setup | — |
-| #2 | [Chore] Initialise Next.js 15 project with TypeScript and Tailwind | — |
-| #3 | [Chore] Configure Prisma with Supabase PostgreSQL | — |
-| #4 | [Chore] Write Prisma schema for all tables | — |
+| [#1](https://github.com/iftyzubaer/lokk/issues/1) | [Chore] Initial repo scaffold and conventions setup | — |
+| [#2](https://github.com/iftyzubaer/lokk/issues/2) | [Chore] Initialise Next.js 15 project with TypeScript and Tailwind | — |
+| [#3](https://github.com/iftyzubaer/lokk/issues/3) | [Chore] Configure Prisma with Supabase PostgreSQL | — |
+| [#4](https://github.com/iftyzubaer/lokk/issues/4) | [Chore] Write Prisma schema for all tables | — |
 
 ### Review
 
-- #1 Done - repo scaffolded, conventions set up, wiki created, labels and board configured, `dev` branch created
-- #2 Done - Next.js 15 initialised with TypeScript, Tailwind, shadcn/ui (Vega preset)
-- #3 Done - Prisma configured with Supabase PostgreSQL (had to work around Prisma 7's new config-based datasource setup)
-- #4 Done - full schema defined and pushed to Supabase, all 6 tables verified in Prisma Studio
+- [#1](https://github.com/iftyzubaer/lokk/issues/1) Done - repo scaffolded, conventions set up, wiki created, labels and board configured, `dev` branch created
+- [#2](https://github.com/iftyzubaer/lokk/issues/2) Done - Next.js 15 initialised with TypeScript, Tailwind, shadcn/ui (Vega preset)
+- [#3](https://github.com/iftyzubaer/lokk/issues/3) Done - Prisma configured with Supabase PostgreSQL (had to work around Prisma 7's new config-based datasource setup)
+- [#4](https://github.com/iftyzubaer/lokk/issues/4) Done - full schema defined and pushed to Supabase, all 6 tables verified in Prisma Studio
 
 All four week 1 issues shipped. `dev` merged into `main`, tagged `v0.1.0`.
 
@@ -48,11 +48,11 @@ When picking up a new library/tool mid-project, check its current major version 
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #8 | [Feature] User can sign in via GitHub OAuth | REQ-001 |
-| #9 | [Feature] User can sign in via Google OAuth | REQ-001 |
-| #10 | [Feature] User profile created on first login | REQ-002 |
-| #11 | [Feature] Unauthenticated users redirected to login | REQ-001 |
-| #12 | [Feature] Basic dashboard shell (protected route) | REQ-010 |
+| [#8](https://github.com/iftyzubaer/lokk/issues/8) | [Feature] User can sign in via GitHub OAuth | REQ-001 |
+| [#9](https://github.com/iftyzubaer/lokk/issues/9) | [Feature] User can sign in via Google OAuth | REQ-001 |
+| [#10](https://github.com/iftyzubaer/lokk/issues/10)| [Feature] User profile created on first login | REQ-002 |
+| [#11](https://github.com/iftyzubaer/lokk/issues/11)| [Feature] Unauthenticated users redirected to login | REQ-001 |
+| [#12](https://github.com/iftyzubaer/lokk/issues/12)| [Feature] Basic dashboard shell (protected route) | REQ-010 |
 
 ### Review
 > Fill in at end of week
