@@ -39,11 +39,25 @@ erDiagram
     uuid id PK
     string name
     string email
-    string avatar_url
+    datetime email_verified
+    string image
     int xp
     int streak_count
     date last_active
     timestamp created_at
+  }
+  ACCOUNT {
+    uuid id PK
+    uuid user_id FK
+    string provider
+    string provider_account_id
+    string type
+  }
+  SESSION {
+    uuid id PK
+    string session_token
+    uuid user_id FK
+    datetime expires
   }
   ROOM {
     uuid id PK
@@ -61,7 +75,7 @@ erDiagram
     timestamp joined_at
     timestamp left_at
   }
-  SESSION {
+  STUDY_SESSION {
     uuid id PK
     uuid user_id FK
     uuid room_id FK
@@ -72,7 +86,7 @@ erDiagram
   }
   POMODORO {
     uuid id PK
-    uuid session_id FK
+    uuid study_session_id FK
     int work_minutes
     int break_minutes
     string status
@@ -86,15 +100,18 @@ erDiagram
     timestamp created_at
   }
 
+  USER ||--o{ ACCOUNT : "has"
+  USER ||--o{ SESSION : "has"
   USER ||--o{ ROOM : "hosts"
   USER ||--o{ ROOM_PARTICIPANT : "joins"
-  USER ||--o{ SESSION : "logs"
+  USER ||--o{ STUDY_SESSION : "logs"
   USER ||--o{ MESSAGE : "sends"
   ROOM ||--o{ ROOM_PARTICIPANT : "has"
-  ROOM ||--o{ SESSION : "contains"
+  ROOM ||--o{ STUDY_SESSION : "contains"
   ROOM ||--o{ MESSAGE : "contains"
-  SESSION ||--o{ POMODORO : "tracks"
+  STUDY_SESSION ||--o{ POMODORO : "tracks"
 ```
+_Note:_ Account, Session, and VerificationToken are managed automatically by NextAuth's Prisma adapter; they handle OAuth provider linking and session storage. VerificationToken isn't shown above since it has no relations (used only for email-based flows, which Lokk doesn't use).
 
 ### XP calculation
 - 10 XP per completed Pomodoro
