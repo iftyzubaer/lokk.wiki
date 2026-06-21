@@ -23,10 +23,26 @@ Prisma 7's new `prisma.config.ts`-based setup (replacing `schema.prisma` datasou
 ---
 
 ## Week 2
-> To be filled at end of week
+
+**Shipped:**
+- GitHub OAuth sign-in via NextAuth.js v5
+- Google OAuth sign-in via NextAuth.js v5, with cross-provider account linking by email
+- Prisma adapter wired in — real USER records created on first login, reused on subsequent logins
+- Schema updated: added Account, Session, VerificationToken (NextAuth requirements); renamed original Session model to StudySession to avoid collision
+- Dashboard routes protected via middleware — unauthenticated users redirected to /login
+- Real dashboard shell: shows signed-in user's name, email, working sign-out button
+- Homepage simplified to a clean landing page linking to /login or /dashboard based on auth state
+- `dev` merged into `main`, tagged `v0.2.0`
+
+**Carried over:**
+- None — all planned week 2 issues completed
 
 **Notes:**
+This week required solving a real architectural conflict: NextAuth's Prisma adapter can't run in Edge middleware (Prisma needs Node APIs). Fixed by splitting auth config into an Edge-safe version (auth.config.ts, used by middleware) and a full version with the Prisma adapter (auth.ts, used everywhere else) — this is the officially recommended pattern for this exact issue, not a workaround. Also switched session strategy from database to JWT for middleware compatibility, since database sessions need a DB lookup that Edge can't perform.
+
 Next.js 16 deprecated the `middleware.ts` convention in favor of `proxy.ts`. Still functional, not yet migrated — tracked for week 8 polish.
+
+Process note: a PR was accidentally merged into `main` instead of `dev`. Resolved cleanly by fast-forwarding `dev` to match `main` — no commits lost, no conflicts.
 
 ---
 
