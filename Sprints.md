@@ -55,15 +55,27 @@ When picking up a new library/tool mid-project, check its current major version 
 | [#12](https://github.com/iftyzubaer/lokk/issues/12)| [Feature] Basic dashboard shell (protected route) | REQ-010 |
 
 ### Review
-> Fill in at end of week
+
+- [#8](https://github.com/iftyzubaer/lokk/issues/8) Done — GitHub OAuth sign-in working
+- [#9](https://github.com/iftyzubaer/lokk/issues/9) Done — Google OAuth sign-in working
+- [#10](https://github.com/iftyzubaer/lokk/issues/10) Done — User profile created in database on first login via Prisma adapter, accounts linked across providers by email
+- [#11](https://github.com/iftyzubaer/lokk/issues/11) Done — Dashboard routes protected via middleware, unauthenticated users redirected to /login
+- [#12](https://github.com/iftyzubaer/lokk/issues/12) Done — Real dashboard shell showing user info and sign-out
+
+All five week 2 issues shipped. `dev` merged into `main`, tagged `v0.2.0`.
 
 ### Retrospective
 
 **What went well:**
+Both OAuth providers working end to end, including account linking across providers by email. The auth architecture is solid — Prisma adapter creates real database records, sessions work correctly, routes are properly protected. Good vertical slicing meant each issue was independently testable.
 
 **What didn't:**
+This was the hardest week so far, technically. Several real obstacles hit one after another: NextAuth v5 requires `AUTH_SECRET` (not `NEXTAUTH_SECRET` from v4 docs), Google OAuth has two separate fields (JavaScript origins vs redirect URIs) that's easy to misconfigure, Prisma's adapter required a schema naming collision fix (`Session` → `StudySession`), and most significantly — Prisma can't run in Next.js Edge middleware at all, requiring a split auth config (`auth.config.ts` for Edge, `auth.ts` for full app) and a switch from database to JWT session strategy to make middleware-based route protection work.
+
+Also had a process slip: merged the [#12](https://github.com/iftyzubaer/lokk/issues/12) PR into `main` instead of `dev` by mistake — caught it, fixed it cleanly by fast-forwarding `dev` to match `main`, no data lost. And ran into a strange editor-not-saving issue mid-session that cost real debugging time before realizing the file on disk wasn't updating.
 
 **What to change next week:**
+Before merging any PR, explicitly check the base branch dropdown — don't rely on memory or GitHub's default. When debugging something that "isn't working" despite seemingly correct code, verify the file on disk directly with `cat` before assuming the logic is wrong. Continue checking current major-version docs for any library before assuming older patterns apply (this saved time once we started doing it consistently from week 1's Prisma issue onward).
 
 ---
 
