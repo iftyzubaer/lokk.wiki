@@ -125,6 +125,21 @@ _Note:_ Account, Session, and VerificationToken are managed automatically by Nex
 
 ---
 
+## Auth flow
+
+```mermaid
+flowchart TD
+    A[Browser requests /dashboard] --> B[Edge middleware]
+    B --> C{Valid JWT session?}
+    C -->|No| D[Redirect to /login]
+    C -->|Yes| E[Request continues]
+    E --> F[Dashboard page renders<br/>Node runtime — Prisma allowed]
+```
+
+Middleware runs in Next.js's Edge runtime, which can't execute Prisma (Node-only APIs). This is why session strategy is JWT, not database — JWT sessions are self-verifying using `AUTH_SECRET`, so middleware can check validity without a database call. Once a request passes the check and reaches the actual page (running in the regular Node runtime, not Edge), Prisma is available again to fetch real user data.
+
+---
+
 ## ADRs
 
 | ADR | Decision |
