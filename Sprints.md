@@ -211,6 +211,7 @@ When picking up a new library/tool mid-project, check its current major version 
 | #39 | [Chore] Error handling on all API routes | — |
 | #40 | [Chore] Loading states on all async operations | — |
 | #41 | [Bug] To be created as bugs are found in weeks 1–7 | — |
+| #42 | [Chore] Migrate middleware.ts to proxy.ts convention | — |
 
 ### Review
 > Fill in at end of week
@@ -232,10 +233,10 @@ When picking up a new library/tool mid-project, check its current major version 
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #42 | [Chore] Configure production env vars on Vercel | — |
-| #43 | [Chore] Verify OAuth redirect URIs for production domain | — |
-| #44 | [Chore] Final README and docs pass | — |
-| #45 | [Chore] Open public beta — share link in content post | — |
+| #43 | [Chore] Configure production env vars on Vercel | — |
+| #44 | [Chore] Verify OAuth redirect URIs for production domain | — |
+| #45 | [Chore] Final README and docs pass | — |
+| #46 | [Chore] Open public beta — share link in content post | — |
 
 ### Review
 > Fill in at end of week
@@ -257,9 +258,9 @@ When picking up a new library/tool mid-project, check its current major version 
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #46 | [Bug] Beta feedback — round 1 fixes | — |
-| #47 | [Docs] Write portfolio case study | — |
-| #48 | [Docs] Public retrospective: what I built, what I learned | — |
+| #47 | [Bug] Beta feedback — round 1 fixes | — |
+| #48 | [Docs] Write portfolio case study | — |
+| #49 | [Docs] Public retrospective: what I built, what I learned | — |
 
 ### Review
 > Fill in at end of week
