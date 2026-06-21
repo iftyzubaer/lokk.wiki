@@ -25,6 +25,9 @@ Prisma 7's new `prisma.config.ts`-based setup (replacing `schema.prisma` datasou
 ## Week 2
 > To be filled at end of week
 
+**Notes:**
+Next.js 16 deprecated the `middleware.ts` convention in favor of `proxy.ts`. Still functional, not yet migrated — tracked for week 8 polish.
+
 ---
 
 ## Week 3
