@@ -16,8 +16,8 @@ Requirements follow MoSCoW prioritisation:
 |----|-------------|--------|
 | REQ-001 | A user can sign up and log in using GitHub or Google OAuth | [#8](https://github.com/iftyzubaer/lokk/issues/8), [#9](https://github.com/iftyzubaer/lokk/issues/9), [#11](https://github.com/iftyzubaer/lokk/issues/11) |
 | REQ-002 | On first login, a user profile is created with name, email, and avatar | [#10](https://github.com/iftyzubaer/lokk/issues/10) |
-| REQ-003 | An authenticated user can create a named study room with an optional subject | |
-| REQ-004 | An authenticated user can join an existing public study room | |
+| REQ-003 | An authenticated user can create a named study room with an optional subject | [#18](https://github.com/iftyzubaer/lokk/issues/8), [#19](https://github.com/iftyzubaer/lokk/issues/19), [#20](https://github.com/iftyzubaer/lokk/issues/20) |
+| REQ-004 | An authenticated user can join an existing public study room | [#21](https://github.com/iftyzubaer/lokk/issues/21), [#22](https://github.com/iftyzubaer/lokk/issues/22), [#23](https://github.com/iftyzubaer/lokk/issues/23) |
 | REQ-005 | Users in a room can see who else is currently present, updated in real time | |
 | REQ-006 | A user in a room can start a Pomodoro timer (25 min work / 5 min break) | |
 | REQ-007 | When a user leaves a room, a session record is created with duration | |
