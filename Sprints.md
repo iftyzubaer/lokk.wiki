@@ -86,12 +86,12 @@ Before merging any PR, explicitly check the base branch dropdown — don't rely 
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #10 | [Feature] API route: create study room | REQ-003 |
-| #11 | [Feature] UI: create room form and submission | REQ-003 |
-| #12 | [Feature] Redirect to room page on successful creation | REQ-003 |
-| #13 | [Feature] API route: join a public room | REQ-004 |
-| #14 | [Feature] UI: public room listing page | REQ-004 |
-| #15 | [Feature] UI: room page shell with participant list | REQ-004 |
+| [#18](https://github.com/iftyzubaer/lokk/issues/18) | [Feature] API route: create study room | REQ-003 |
+| [#19](https://github.com/iftyzubaer/lokk/issues/19) | [Feature] UI: create room form and submission | REQ-003 |
+| [#20](https://github.com/iftyzubaer/lokk/issues/20) | [Feature] Redirect to room page on successful creation | REQ-003 |
+| [#21](https://github.com/iftyzubaer/lokk/issues/21) | [Feature] API route: join a public room | REQ-004 |
+| [#22](https://github.com/iftyzubaer/lokk/issues/22) | [Feature] UI: public room listing page | REQ-004 |
+| [#23](https://github.com/iftyzubaer/lokk/issues/23) | [Feature] UI: room page shell with participant list | REQ-004 |
 
 ### Review
 > Fill in at end of week
