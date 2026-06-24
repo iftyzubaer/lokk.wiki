@@ -47,7 +47,27 @@ Process note: a PR was accidentally merged into `main` instead of `dev`. Resolve
 ---
 
 ## Week 3
-> To be filled at end of week
+
+**Shipped:**
+- POST /api/rooms — create room API route with auth and validation
+- Create room form on dashboard with client-side validation and loading state
+- Dynamic room page at /rooms/[id] showing room name, subject, host info
+- POST /api/rooms/[id]/join — join room API route with duplicate prevention
+- Public room listing page at /rooms with join button per room
+- Participant list on room page showing current users with avatars
+- Next.js remotePatterns configured for GitHub and Google image domains
+- Row Level Security enabled on all 9 Supabase tables (security fix)
+- ADR 002 documenting RLS decision
+- Architecture wiki updated with Security section
+- `dev` merged into `main`, tagged `v0.3.0`
+
+**Carried over:**
+- None — all planned week 3 issues completed
+
+**Notes:**
+Supabase sent a critical security alert mid-week — all tables were publicly accessible via the PostgREST API since RLS was not enabled. Fixed immediately, added as an unplanned issue (#30) to keep the traceability chain intact. Prisma unaffected since it uses the service role connection which bypasses RLS.
+
+Git workflow slip: accidentally committed #20's work directly to dev instead of its feature branch — recovered via git reflog and cherry-pick. No data lost.
 
 ---
 
