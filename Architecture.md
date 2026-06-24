@@ -140,8 +140,23 @@ Middleware runs in Next.js's Edge runtime, which can't execute Prisma (Node-only
 
 ---
 
-## ADRs
+## Security
+
+### Row Level Security
+
+All Supabase tables have Row Level Security (RLS) enabled with no permissive policies defined. This blocks all public access via Supabase's PostgREST API.
+
+Lokk does not use the Supabase client SDK or PostgREST API directly — all database access goes through Prisma ORM using the service role connection string, which bypasses RLS entirely. Enabling RLS with no policies is therefore safe and correct — it locks down the public API without affecting the application.
+
+If Lokk ever adopts the Supabase client SDK for client-side queries, RLS policies will need to be defined per table before doing so.
+
+See [ADR 002](../blob/main/docs/decisions/002-row-level-security.md) for the full decision record.
+
+---
+
+### ADRs
 
 | ADR | Decision |
 |-----|----------|
 | [ADR 001](../blob/main/docs/decisions/001-tech-stack.md) | Tech stack — Next.js, Supabase, Pusher, Vercel |
+| [ADR 002](../blob/main/docs/decisions/002-row-level-security.md) | Row Level Security enabled on all tables |
