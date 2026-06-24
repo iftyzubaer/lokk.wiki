@@ -50,17 +50,17 @@ When picking up a new library/tool mid-project, check its current major version 
 |-------|-------|-------------|
 | [#8](https://github.com/iftyzubaer/lokk/issues/8) | [Feature] User can sign in via GitHub OAuth | REQ-001 |
 | [#9](https://github.com/iftyzubaer/lokk/issues/9) | [Feature] User can sign in via Google OAuth | REQ-001 |
-| [#10](https://github.com/iftyzubaer/lokk/issues/10)| [Feature] User profile created on first login | REQ-002 |
-| [#11](https://github.com/iftyzubaer/lokk/issues/11)| [Feature] Unauthenticated users redirected to login | REQ-001 |
-| [#12](https://github.com/iftyzubaer/lokk/issues/12)| [Feature] Basic dashboard shell (protected route) | REQ-010 |
+| [#10](https://github.com/iftyzubaer/lokk/issues/10) | [Feature] User profile created on first login | REQ-002 |
+| [#11](https://github.com/iftyzubaer/lokk/issues/11) | [Feature] Unauthenticated users redirected to login | REQ-001 |
+| [#12](https://github.com/iftyzubaer/lokk/issues/12) | [Feature] Basic dashboard shell (protected route) | REQ-010 |
 
 ### Review
 
-- [#8](https://github.com/iftyzubaer/lokk/issues/8) Done — GitHub OAuth sign-in working
-- [#9](https://github.com/iftyzubaer/lokk/issues/9) Done — Google OAuth sign-in working
-- [#10](https://github.com/iftyzubaer/lokk/issues/10) Done — User profile created in database on first login via Prisma adapter, accounts linked across providers by email
-- [#11](https://github.com/iftyzubaer/lokk/issues/11) Done — Dashboard routes protected via middleware, unauthenticated users redirected to /login
-- [#12](https://github.com/iftyzubaer/lokk/issues/12) Done — Real dashboard shell showing user info and sign-out
+- [#8](https://github.com/iftyzubaer/lokk/issues/8) Done - GitHub OAuth sign-in working
+- [#9](https://github.com/iftyzubaer/lokk/issues/9) Done - Google OAuth sign-in working
+- [#10](https://github.com/iftyzubaer/lokk/issues/10) Done - User profile created in database on first login via Prisma adapter, accounts linked across providers by email
+- [#11](https://github.com/iftyzubaer/lokk/issues/11) Done - Dashboard routes protected via middleware, unauthenticated users redirected to /login
+- [#12](https://github.com/iftyzubaer/lokk/issues/12) Done - Real dashboard shell showing user info and sign-out
 
 All five week 2 issues shipped. `dev` merged into `main`, tagged `v0.2.0`.
 
@@ -95,15 +95,27 @@ Before merging any PR, explicitly check the base branch dropdown — don't rely 
 | [#30](https://github.com/iftyzubaer/lokk/issues/30) | [Chore] Enable Row Level Security on all Supabase tables | — |
 
 ### Review
-> Fill in at end of week
+
+- [#18](https://github.com/iftyzubaer/lokk/issues/18) Done - API route: create study room
+- [#19](https://github.com/iftyzubaer/lokk/issues/19) Done - UI: create room form and submission
+- [#20](https://github.com/iftyzubaer/lokk/issues/20) Done - Redirect to room page on successful creation
+- [#21](https://github.com/iftyzubaer/lokk/issues/21) Done - API route: join a public room
+- [#22](https://github.com/iftyzubaer/lokk/issues/22) Done - UI: public room listing page
+- [#23](https://github.com/iftyzubaer/lokk/issues/23) Done - UI: room page shell with participant list
+- [#30](https://github.com/iftyzubaer/lokk/issues/30) Done - Enable Row Level Security on all Supabase tables (unplanned — Supabase security alert)
+
+All planned week 3 issues shipped plus one unplanned security fix. `dev` merged into `main`, tagged `v0.3.0`.
 
 ### Retrospective
 
 **What went well:**
+Vertical slicing paid off clearly this week — each issue delivered something independently testable, so the full create → join → view flow came together cleanly by the end. The API routes were straightforward to build and test with curl before any UI existed. Room participant list with avatars worked first try once remotePatterns was configured.
 
 **What didn't:**
+Hit a git workflow slip again — forgot to fetch the branch from GitHub before trying to check it out locally, which caused the [#20](https://github.com/iftyzubaer/lokk/issues/20) commit to accidentally land on dev instead of the feature branch. Recovered cleanly with git reflog + cherry-pick but cost real time. Also received an unexpected Supabase security alert mid-week (RLS not enabled) which added an unplanned issue to the sprint.
 
 **What to change next week:**
+Always run `git fetch origin` before checking out any branch created from a GitHub issue — this is now a hard rule before every new issue. Check Supabase Advisors periodically rather than waiting for an email alert.
 
 ---
 
