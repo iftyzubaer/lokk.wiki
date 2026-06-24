@@ -92,6 +92,7 @@ Before merging any PR, explicitly check the base branch dropdown — don't rely 
 | [#21](https://github.com/iftyzubaer/lokk/issues/21) | [Feature] API route: join a public room | REQ-004 |
 | [#22](https://github.com/iftyzubaer/lokk/issues/22) | [Feature] UI: public room listing page | REQ-004 |
 | [#23](https://github.com/iftyzubaer/lokk/issues/23) | [Feature] UI: room page shell with participant list | REQ-004 |
+| [#30](https://github.com/iftyzubaer/lokk/issues/30) | [Chore] Enable Row Level Security on all Supabase tables | — |
 
 ### Review
 > Fill in at end of week
