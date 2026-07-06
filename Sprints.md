@@ -126,14 +126,13 @@ Always run `git fetch origin` before checking out any branch created from a GitH
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #16 | [Chore] Set up Pusher account and configure env vars | — |
-| #17 | [Feature] Server triggers Pusher event on room join | REQ-005 |
-| #18 | [Feature] Server triggers Pusher event on room leave | REQ-005 |
-| #19 | [Feature] Client subscribes to room Pusher channel | REQ-005 |
-| #20 | [Feature] Participant list updates in real time on join/leave | REQ-005 |
-| #21 | [Feature] API route: send a message in a room | REQ-013 |
-| #22 | [Feature] UI: chat panel in room with message input | REQ-013 |
-| #23 | [Feature] Messages appear in real time via Pusher for all room members | REQ-013 |
+| [#32](https://github.com/iftyzubaer/lokk/issues/32) | [Chore] Set up Pusher account and configure env vars | — |
+| [#33](https://github.com/iftyzubaer/lokk/issues/33) | [Feature] Server triggers Pusher event on room join | REQ-005 |
+| [#34](https://github.com/iftyzubaer/lokk/issues/34) | [Feature] Server triggers Pusher event on room leave | REQ-005 |
+| [#35](https://github.com/iftyzubaer/lokk/issues/35) | [Feature] Client subscribes to room Pusher channel | REQ-005 |
+| [#36](https://github.com/iftyzubaer/lokk/issues/36) | [Feature] Participant list updates in real time on join/leave | REQ-005 |
+| [#37](https://github.com/iftyzubaer/lokk/issues/37) | [Feature] API route: send a message in a room | REQ-013 |
+| [#38](https://github.com/iftyzubaer/lokk/issues/38) | [Feature] UI: chat panel in room with real-time messages | REQ-013 |
 
 ### Review
 > Fill in at end of week
