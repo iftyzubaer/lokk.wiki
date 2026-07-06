@@ -18,7 +18,7 @@ Requirements follow MoSCoW prioritisation:
 | REQ-002 | On first login, a user profile is created with name, email, and avatar | [#10](https://github.com/iftyzubaer/lokk/issues/10) |
 | REQ-003 | An authenticated user can create a named study room with an optional subject | [#18](https://github.com/iftyzubaer/lokk/issues/8), [#19](https://github.com/iftyzubaer/lokk/issues/19), [#20](https://github.com/iftyzubaer/lokk/issues/20) |
 | REQ-004 | An authenticated user can join an existing public study room | [#21](https://github.com/iftyzubaer/lokk/issues/21), [#22](https://github.com/iftyzubaer/lokk/issues/22), [#23](https://github.com/iftyzubaer/lokk/issues/23) |
-| REQ-005 | Users in a room can see who else is currently present, updated in real time | |
+| REQ-005 | Users in a room can see who else is currently present, updated in real time | [#33](https://github.com/iftyzubaer/lokk/issues/33), [#34](https://github.com/iftyzubaer/lokk/issues/34), [#35](https://github.com/iftyzubaer/lokk/issues/35), [#36](https://github.com/iftyzubaer/lokk/issues/36) |
 | REQ-006 | A user in a room can start a Pomodoro timer (25 min work / 5 min break) | |
 | REQ-007 | When a user leaves a room, a session record is created with duration | |
 | REQ-008 | A user earns XP at the end of each session (10 XP per Pomodoro + 1 XP per minute) | |
@@ -31,7 +31,7 @@ Requirements follow MoSCoW prioritisation:
 |----|-------------|--------|
 | REQ-011 | A user can see a leaderboard of all users ranked by XP | |
 | REQ-012 | A user can view their full session history with dates and durations | |
-| REQ-013 | A user can send and receive text messages inside a study room in real time | |
+| REQ-013 | A user can send and receive text messages inside a study room in real time | [#37](https://github.com/iftyzubaer/lokk/issues/37), [#38](https://github.com/iftyzubaer/lokk/issues/38) |
 
 ## Could have
 
