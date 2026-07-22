@@ -135,15 +135,27 @@ Always run `git fetch origin` before checking out any branch created from a GitH
 | [#38](https://github.com/iftyzubaer/lokk/issues/38) | [Feature] UI: chat panel in room with real-time messages | REQ-013 |
 
 ### Review
-> Fill in at end of week
+
+- [#32](https://github.com/iftyzubaer/lokk/issues/32) Done — Pusher account set up, env vars configured, packages installed
+- [#33](https://github.com/iftyzubaer/lokk/issues/33) Done — Server triggers user-joined event on room join
+- [#34](https://github.com/iftyzubaer/lokk/issues/34) Done — Server triggers user-left event on room leave, leave button added
+- [#35](https://github.com/iftyzubaer/lokk/issues/35) Done — Client subscribes to room Pusher channel, participant list updates in real time
+- [#36](https://github.com/iftyzubaer/lokk/issues/36) Done — Full end-to-end real-time presence validated across two browser windows
+- [#37](https://github.com/iftyzubaer/lokk/issues/37) Done — API route to send and fetch room messages
+- [#39](https://github.com/iftyzubaer/lokk/issues/39) Done — Real-time chat panel with message history and bubble UI
+
+All seven week 4 issues shipped. `dev` merged into `main`, tagged `v0.4.0`.
 
 ### Retrospective
 
 **What went well:**
+The Pusher integration came together cleanly once the server/client split was in place. The moment the participant list updated in real time across two browser windows without a refresh was genuinely satisfying — that's the feature that makes Lokk feel like a real product. Chat worked first try after presence was working since it followed the exact same pattern. Vertical slicing again proved its value — having the server events working and confirmed in the Pusher debug console before touching any client code made debugging much easier.
 
 **What didn't:**
+Two technical issues cost real time. First, `pusher-js` can't be instantiated on the server side — importing it from a shared `lib/pusher.ts` file caused API routes to crash with a constructor error. Fixed by splitting into separate server and client modules. Second, `pusher-js` has an ES module default export issue that requires `require()` instead of `import` to resolve — not obvious from the docs. Found a stale duplicate participant bug from week 3 testing that caused the same user to appear twice in the participant list — fixed with client-side deduplication as a safety net. Also Supabase paused mid-session, which interrupted testing.
 
 **What to change next week:**
+When adding any new library, check immediately whether it's browser-only or Node-only before putting it in a shared module. Supabase free tier pausing is becoming a regular interruption — worth keeping the project active by hitting the dashboard periodically during dev sessions.
 
 ---
 
