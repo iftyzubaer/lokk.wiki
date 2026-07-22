@@ -72,7 +72,25 @@ Git workflow slip: accidentally committed #20's work directly to dev instead of 
 ---
 
 ## Week 4
-> To be filled at end of week
+
+**Shipped:**
+- Pusher Channels set up — server SDK (pusher) and client SDK (pusher-js) installed and configured
+- lib/pusher-server.ts and lib/pusher-client.ts — split into separate modules to prevent browser-only code running server-side
+- POST /api/rooms/[id]/join updated to trigger user-joined Pusher event after database write
+- POST /api/rooms/[id]/leave — new route setting leftAt and triggering user-left Pusher event
+- Leave room button component
+- RoomClient component — Pusher channel subscription, real-time participant list updates
+- POST /api/rooms/[id]/messages — send message, write to database, trigger message-sent Pusher event
+- GET /api/rooms/[id]/messages — fetch last 50 messages for a room
+- RoomChat component — real-time chat panel, bubble UI, message history loaded on page entry, auto-scroll
+- Client-side participant deduplication fix
+- `dev` merged into `main`, tagged `v0.4.0`
+
+**Carried over:**
+- None — all planned week 4 issues completed
+
+**Notes:**
+pusher-js is browser-only and can't be imported in server-side API routes — split into separate modules. Also requires require() instead of import due to an ES module default export issue. Stale duplicate participant records from week 3 testing caused a UI bug (same user appearing twice) — fixed with client-side dedup. Supabase project paused mid-session again — resumed manually.
 
 ---
 
