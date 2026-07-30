@@ -19,10 +19,10 @@ Requirements follow MoSCoW prioritisation:
 | REQ-003 | An authenticated user can create a named study room with an optional subject | [#18](https://github.com/iftyzubaer/lokk/issues/8), [#19](https://github.com/iftyzubaer/lokk/issues/19), [#20](https://github.com/iftyzubaer/lokk/issues/20) |
 | REQ-004 | An authenticated user can join an existing public study room | [#21](https://github.com/iftyzubaer/lokk/issues/21), [#22](https://github.com/iftyzubaer/lokk/issues/22), [#23](https://github.com/iftyzubaer/lokk/issues/23) |
 | REQ-005 | Users in a room can see who else is currently present, updated in real time | [#33](https://github.com/iftyzubaer/lokk/issues/33), [#34](https://github.com/iftyzubaer/lokk/issues/34), [#35](https://github.com/iftyzubaer/lokk/issues/35), [#36](https://github.com/iftyzubaer/lokk/issues/36) |
-| REQ-006 | A user in a room can start a Pomodoro timer (25 min work / 5 min break) | [#46](https://github.com/iftyzubaer/lokk/issues/46), [#47](https://github.com/iftyzubaer/lokk/issues/47), [#48](https://github.com/iftyzubaer/lokk/issues/48) |
+| REQ-006 | A user in a room can run an individual Pomodoro timer (25 min work / 5 min break) | [#46](https://github.com/iftyzubaer/lokk/issues/46), [#48](https://github.com/iftyzubaer/lokk/issues/48) |
 | REQ-007 | When a user leaves a room, a session record is created with duration | [#49](https://github.com/iftyzubaer/lokk/issues/49), [#50](https://github.com/iftyzubaer/lokk/issues/50) |
-| REQ-008 | A user earns XP at the end of each session (10 XP per Pomodoro + 1 XP per minute) | |
-| REQ-009 | A user has a streak counter that increments on consecutive daily sessions | |
+| REQ-008 | A user earns XP based on time spent in a room (1 XP per minute) | [#49](https://github.com/iftyzubaer/lokk/issues/49) |
+| REQ-009 | A user has a streak counter that increments on consecutive daily sessions |[#53](https://github.com/iftyzubaer/lokk/issues/53), [#54](https://github.com/iftyzubaer/lokk/issues/54) |
 | REQ-010 | A user can view their dashboard showing XP, streak, total hours, and recent sessions | [#12](https://github.com/iftyzubaer/lokk/issues/12)|
 
 ## Should have
@@ -32,6 +32,8 @@ Requirements follow MoSCoW prioritisation:
 | REQ-011 | A user can see a leaderboard of all users ranked by XP | |
 | REQ-012 | A user can view their full session history with dates and durations | |
 | REQ-013 | A user can send and receive text messages inside a study room in real time | [#37](https://github.com/iftyzubaer/lokk/issues/37), [#38](https://github.com/iftyzubaer/lokk/issues/38) |
+| REQ-021 | A user can add personal to-do items while in a room | — |
+| REQ-022 | A room has a selectable background wallpaper from a set of presets | — |
 
 ## Could have
 
@@ -48,7 +50,9 @@ Requirements follow MoSCoW prioritisation:
 | REQ-017 | AI study suggestions | Post-v1 |
 | REQ-018 | Calendar and session scheduling | Post-v1 |
 | REQ-019 | Email / password authentication | OAuth only for v1 |
-| REQ-020 | In-room voice chat | Post-v1 |
+| REQ-020 | In-room voice chat | Requires WebRTC — post-v1 |
+| REQ-023 | Universal or individual music player | Post-v1 |
+| REQ-024 | Shared to-do progress bar visible to all room participants | Post-v1 |
 
 ---
 
@@ -59,3 +63,8 @@ Requirements follow MoSCoW prioritisation:
 | 2025-06 | Initial requirements defined | Project kickoff |
 | 2025-06 | Added REQ-013 (text chat) to Should have | Feasible using existing Pusher setup |
 | 2025-06 | Split original REQ-019 into REQ-013 (text) and REQ-020 (voice) | Voice chat requires WebRTC — out of scope for v1 |
+| 2026-07 | REQ-006 updated — timer is individual per user, not shared/synced across room | Shared timer creates poor UX (mid-session joins, single controller) — individual timers are a better fit |
+| 2026-07 | REQ-008 updated — XP is time-based (1 XP per minute) not Pomodoro-completion-based | Simpler to implement, closer to how Studyverse actually worked, removes need for Pusher timer sync |
+| 2026-07 | Added REQ-021 (personal to-do), REQ-022 (background wallpaper) to Should have | Achievable in remaining weeks, high visual/UX impact for content and beta |
+| 2026-07 | Added REQ-023 (music player), REQ-024 (shared to-do bar) to Won't have (v1) | Out of scope for solo 10-week build |
+| 2026-07 | Closed #47 (Pusher timer sync) — won't implement | Individual timers make sync unnecessary |
