@@ -166,11 +166,11 @@ When adding any new library, check immediately whether it's browser-only or Node
 
 | Issue | Title | Requirement |
 |-------|-------|-------------|
-| #24 | [Feature] Pomodoro timer UI (25 min work / 5 min break) | REQ-006 |
-| #25 | [Feature] Timer state synced via Pusher to all room members | REQ-006 |
-| #26 | [Feature] API route: record completed Pomodoro | REQ-006 |
-| #27 | [Feature] API route: end session on room leave | REQ-007 |
-| #28 | [Feature] Session record written with duration on leave | REQ-007 |
+| [#46](https://github.com/iftyzubaer/lokk/issues/46) | [Feature] Pomodoro timer UI (25 min work / 5 min break) | REQ-006 |
+| [#47](https://github.com/iftyzubaer/lokk/issues/47) | [Feature] Timer state synced via Pusher to all room members | REQ-006 |
+| [#48](https://github.com/iftyzubaer/lokk/issues/48) | [Feature] API route: record completed Pomodoro | REQ-006 |
+| [#49](https://github.com/iftyzubaer/lokk/issues/49) | [Feature] API route: end session on room leave | REQ-007 |
+| [#50](https://github.com/iftyzubaer/lokk/issues/50) | [Feature] Session record written with duration on leave | REQ-007 |
 
 ### Review
 > Fill in at end of week
