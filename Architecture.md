@@ -160,3 +160,4 @@ See [ADR 002](../blob/main/docs/decisions/002-row-level-security.md) for the ful
 |-----|----------|
 | [ADR 001](../blob/main/docs/decisions/001-tech-stack.md) | Tech stack — Next.js, Supabase, Pusher, Vercel |
 | [ADR 002](../blob/main/docs/decisions/002-row-level-security.md) | Row Level Security enabled on all tables |
+| [ADR 003](../blob/main/docs/decisions/003-timer-and-xp-approach.md) | Individual timers per user, time-based XP (1 XP per minute) |
