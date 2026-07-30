@@ -19,8 +19,8 @@ Requirements follow MoSCoW prioritisation:
 | REQ-003 | An authenticated user can create a named study room with an optional subject | [#18](https://github.com/iftyzubaer/lokk/issues/8), [#19](https://github.com/iftyzubaer/lokk/issues/19), [#20](https://github.com/iftyzubaer/lokk/issues/20) |
 | REQ-004 | An authenticated user can join an existing public study room | [#21](https://github.com/iftyzubaer/lokk/issues/21), [#22](https://github.com/iftyzubaer/lokk/issues/22), [#23](https://github.com/iftyzubaer/lokk/issues/23) |
 | REQ-005 | Users in a room can see who else is currently present, updated in real time | [#33](https://github.com/iftyzubaer/lokk/issues/33), [#34](https://github.com/iftyzubaer/lokk/issues/34), [#35](https://github.com/iftyzubaer/lokk/issues/35), [#36](https://github.com/iftyzubaer/lokk/issues/36) |
-| REQ-006 | A user in a room can start a Pomodoro timer (25 min work / 5 min break) | |
-| REQ-007 | When a user leaves a room, a session record is created with duration | |
+| REQ-006 | A user in a room can start a Pomodoro timer (25 min work / 5 min break) | [#46](https://github.com/iftyzubaer/lokk/issues/46), [#47](https://github.com/iftyzubaer/lokk/issues/47), [#48](https://github.com/iftyzubaer/lokk/issues/48) |
+| REQ-007 | When a user leaves a room, a session record is created with duration | [#49](https://github.com/iftyzubaer/lokk/issues/49), [#50](https://github.com/iftyzubaer/lokk/issues/50) |
 | REQ-008 | A user earns XP at the end of each session (10 XP per Pomodoro + 1 XP per minute) | |
 | REQ-009 | A user has a streak counter that increments on consecutive daily sessions | |
 | REQ-010 | A user can view their dashboard showing XP, streak, total hours, and recent sessions | [#12](https://github.com/iftyzubaer/lokk/issues/12)|
