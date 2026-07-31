@@ -173,15 +173,25 @@ When adding any new library, check immediately whether it's browser-only or Node
 | [#50](https://github.com/iftyzubaer/lokk/issues/50) | [Feature] Session record written with duration on leave | REQ-007 |
 
 ### Review
-> Fill in at end of week
+
+- [#46](https://github.com/iftyzubaer/lokk/issues/46) Done — Pomodoro timer UI with work/break phases, start/pause/reset
+- [#47](https://github.com/iftyzubaer/lokk/issues/47) Closed (won't implement) — shared timer sync abandoned in favour of individual timers per user
+- [#48](https://github.com/iftyzubaer/lokk/issues/48) Done — Session recording and time-based XP calculation on room leave
+- [#49](https://github.com/iftyzubaer/lokk/issues/49) Done — Session summary banner shown after leaving room
+- [#50](https://github.com/iftyzubaer/lokk/issues/50) Closed (covered by [#49](https://github.com/iftyzubaer/lokk/issues/49)) — session summary implemented as part of [#49](https://github.com/iftyzubaer/lokk/issues/49)
+
+All planned week 5 issues resolved. `dev` merged into `main`, tagged `v0.5.0`.
 
 ### Retrospective
 
 **What went well:**
+The Prisma transaction for session end was clean — three writes in one atomic operation, no risk of partial data. The session summary banner was a small touch that makes leaving a room feel rewarding. Timer component worked well as an individual tool — no real-time sync needed.
 
 **What didn't:**
+Spent time building the Pusher timer sync ([#47](https://github.com/iftyzubaer/lokk/issues/47)) before realising the UX approach was wrong — shared timers create too many edge cases (mid-session joins, single controller). Should have thought through the UX more carefully before starting the implementation. Branch checkout failures continue to be a recurring issue — the silent failure pattern keeps causing accidental commits to dev.
 
 **What to change next week:**
+Always verify branch checkout succeeded before writing any code — check `git branch` immediately after switching. Think through UX implications of a feature before building it, not after. Week 6 is streaks and dashboard — relatively straightforward after the complexity of weeks 4 and 5.
 
 ---
 
