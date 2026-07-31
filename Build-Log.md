@@ -95,7 +95,20 @@ pusher-js is browser-only and can't be imported in server-side API routes — sp
 ---
 
 ## Week 5
-> To be filled at end of week
+
+**Shipped:**
+- Pomodoro timer component — 25 min work / 5 min break, individual per user, progress bar, phase indicator
+- Session recording on room leave — StudySession record with duration, startedAt, endedAt
+- Time-based XP calculation — 1 XP per minute, USER.xp incremented via Prisma transaction
+- Session summary banner on /rooms — duration and XP shown after leaving
+- ADR 003 — documents individual timer approach and time-based XP decision
+- `dev` merged into `main`, tagged `v0.5.0`
+
+**Carried over:**
+- None
+
+**Notes:**
+#47 (Pusher timer sync) built partially then abandoned — shared timer UX has too many edge cases. Individual timers per user are the correct approach. Time-based XP simplifies the model significantly vs Pomodoro-completion tracking. Branch checkout silent failure caused two accidental commits to dev — recovered via git branch -b and git reset --hard each time.
 
 ---
 
